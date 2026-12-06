@@ -19,3 +19,8 @@ def item_count(cart):
 
 def cheapest_price(prices):
     return min(prices.values())
+
+
+
+def make_label(name, price):
+    return f"{name} - {price} EUR"
