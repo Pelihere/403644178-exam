@@ -1,0 +1,243 @@
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main|MERGING)
+$ git log --oneline
+afc0026 (HEAD -> main, feature/freeshipping) added free shipping function and change a function in card.py
+a316c9e (origin/feature/label, feature/label) added label
+6c961df s178 added Student name and Student ID
+0975d8e Add gitignore
+82f21ae Initial project files
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main|MERGING)
+$ git branch 
+  feature/freeshipping
+  feature/label
+* main
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main|MERGING)
+$ git merge feature/label 
+fatal: You have not concluded your merge (MERGE_HEAD exists).
+Please, commit your changes before you merge.
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main|MERGING)
+$ git switch feature/freeshipping 
+fatal: cannot switch branch while merging
+Consider "git merge --quit" or "git worktree add".
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main|MERGING)
+$ git merge --abort
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git switch feature/freeshipping 
+Switched to branch 'feature/freeshipping'
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/freeshipping)
+$ git commit -am "added all the new changes"
+On branch feature/freeshipping
+nothing to commit, working tree clean
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/freeshipping)
+$ git status 
+On branch feature/freeshipping
+nothing to commit, working tree clean
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/freeshipping)
+$ git switch main 
+Switched to branch 'main'
+Your branch and 'origin/main' have diverged,
+and have 1 and 1 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git status 
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 1 and 1 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+nothing to commit, working tree clean
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git commit -am "commit all the changes"
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 1 and 1 different commits each, respectively.
+
+nothing to commit, working tree clean
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git merge feature/freeshipping 
+Already up to date.
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git branch -d feature/freeshipping 
+Deleted branch feature/freeshipping (was afc0026).
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git switch -c feature/loyalty
+Switched to a new branch 'feature/loyalty'
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/loyalty)
+$ git branch 
+  feature/label
+* feature/loyalty
+  main
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/loyalty)
+$ git commit -am "changed discounty rate to 0.10"
+[feature/loyalty c23d55d] changed discounty rate to 0.10
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/loyalty)
+$ git switch -c feature/seasonal
+Switched to a new branch 'feature/seasonal'
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/seasonal)
+$ git commit -am "changed discount rate to 0.20"
+[feature/seasonal 3df8b62] changed discount rate to 0.20
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/seasonal)
+$ git switch main 
+Switched to branch 'main'
+Your branch and 'origin/main' have diverged,
+and have 1 and 1 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git merge feature/loyalty
+Updating afc0026..c23d55d
+Fast-forward
+ config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git merge feature/seasonal
+Updating c23d55d..3df8b62
+Fast-forward
+ config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git branch 
+  feature/label
+  feature/loyalty
+  feature/seasonal
+* main
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git status 
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 3 and 1 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+nothing to commit, working tree clean
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git switch feature/seasonal 
+Switched to branch 'feature/seasonal'
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/seasonal)
+$ git status 
+On branch feature/seasonal
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   config.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/seasonal)
+$ git status -s
+ M config.py
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/seasonal)
+$ git commit -m "changed discount"
+On branch feature/seasonal
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   config.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/seasonal)
+$ git add config.py 
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/seasonal)
+$ git commit -m "chaged discount"
+[feature/seasonal f01f297] chaged discount
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/seasonal)
+$ git switch feature/loyalty 
+Switched to branch 'feature/loyalty'
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/loyalty)
+$ git add config.py 
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/loyalty)
+$ git commit -m "changed discount value to 0.20"
+[feature/loyalty d05a456] changed discount value to 0.20
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (feature/loyalty)
+$ git switch main 
+Switched to branch 'main'
+Your branch and 'origin/main' have diverged,
+and have 3 and 1 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git merge feature/seasonal 
+Updating 3df8b62..f01f297
+Fast-forward
+ config.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git merge feature/loyalty 
+Auto-merging config.py
+CONFLICT (content): Merge conflict in config.py
+Automatic merge failed; fix conflicts and then commit the result.
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main|MERGING)
+$ git status 
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 4 and 1 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+        both modified:   config.py
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main|MERGING)
+$ git add config.py 
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main|MERGING)
+$ git commit -m "fixed discount value to 0.20"
+[main 478b0e0] fixed discount value to 0.20
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git push
+To https://github.com/Pelihere/403644178-exam.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/Pelihere/403644178-exam.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ touch terminal.txt
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ 

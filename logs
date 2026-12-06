@@ -1,0 +1,21 @@
+*   478b0e0 fixed discount value to 0.20
+|\  
+| * d05a456 changed discount value to 0.20
+* | f01f297 chaged discount
+* | 3df8b62 changed discount rate to 0.20
+|/  
+* c23d55d changed discounty rate to 0.10
+* afc0026 added free shipping function and change a function in card.py
+| *   a077211 Merge pull request #2 from Pelihere/feature/label
+| |\  
+| |/  
+|/|   
+* | a316c9e added label
+* | 6c961df s178 added Student name and Student ID
+|/  
+* 0975d8e Add gitignore
+| * a133299 Update DISCOUNT_RATE and add seasonal.py
+|/  
+| * 4b22fdc Update DISCOUNT_RATE and add loyalty.py
+|/  
+* 82f21ae Initial project files
