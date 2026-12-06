@@ -240,4 +240,87 @@ S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
 $ touch terminal.txt
 
 S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
-$ 
+$ git log --oneline --graph --all >> logs
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git status 
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 6 and 1 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        logs
+        terminal.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git add .
+warning: in the working copy of 'logs', LF will be replaced by CRLF the next time Git touches it
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Merge branch 'main' of https://github.com/Pelihere/403644178-exam
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git add .
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git commit -m "answers"
+[main ac2d9ea] answers
+ 2 files changed, 264 insertions(+)
+ create mode 100644 logs
+ create mode 100644 terminal.txt
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git push
+To https://github.com/Pelihere/403644178-exam.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/Pelihere/403644178-exam.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git pull
+Merge made by the 'ort' strategy.
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git push
+Enumerating objects: 22, done.
+Counting objects: 100% (22/22), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (19/19), done.
+Writing objects: 100% (19/19), 3.67 KiB | 3.67 MiB/s, done.
+Total 19 (delta 9), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (9/9), completed with 1 local object.
+To https://github.com/Pelihere/403644178-exam.git
+   a077211..dccfa79  main -> main
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
+$ git remote -v
+origin  https://github.com/Pelihere/403644178-exam.git (fetch)
+origin  https://github.com/Pelihere/403644178-exam.git (push)
+
+S7-4@SITE7-4 UCRT64 ~/Desktop/178-exam/exam-shop (main)
